@@ -1,6 +1,6 @@
 # Venture Capital Jobs
 
-**37 open roles at 33 employers** · updated December 22, 2026
+**37 open roles at 33 employers** · updated December 23, 2026
 
 Investor, platform and operations roles at venture capital firms, read from each firm's own careers site.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** StepStone Group (3), Ewing Marion Kauffman Foundation (via Growth Equity Interview Guide) (2), Advantage Capital (via Growth Equity Interview Guide) (2), Boutique Recruiting (via Boutique Recruiting) (1), Susquehanna International Group (via Growth Equity Interview Guide) (1), T. Rowe Price (via Growth Equity Interview Guide) (1), Rubicon Technology Partners (via Growth Equity Interview Guide) (1), Noah Holdings (via Growth Equity Interview Guide) (1)
 
-**11 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs).
+**1 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs).
 
@@ -19,16 +19,16 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
 | *Members only* | Corporate Venture Capital Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Co-op, Venture Capital / Growth Equity Investing | Bala-Cynwyd | Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Analyst, Investment Analyst - Venture Investing | Kansas City | 0-2 yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Associate, Biotech Venture Investing | Baltimore | 1+ yr | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Summer Analyst, Investment Venture Strategy | New York | Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Associate, Investment Associate - Venture Investing | Denver | 1+ yr | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Intern, Venture Investing | Kansas City | Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Principal, Venture Capital Investing | Palo Alto | 7+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Senior Associate, Mission-Aligned Investments | New York | 4+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Executive-in-Residence, Office of the CEO | Boston | 8+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Associate, Venture Capital Funds | Greenwich | 1+ yr | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Susquehanna International Group (via Growth Equity Interview Guide) | Co-op, Venture Capital / Growth Equity Investing | Bala-Cynwyd | Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/susquehanna-international-group-via-grow-co-op-venture-capital-growth-equity-investing-f426253?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Ewing Marion Kauffman Foundation (via Growth Equity Interview Guide) | Analyst, Investment Analyst - Venture Investing | Kansas City | 0-2 yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/ewing-marion-kauffman-foundation-via-gro-analyst-investment-analyst-venture-investing-66a6609?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| T. Rowe Price (via Growth Equity Interview Guide) | Associate, Biotech Venture Investing | Baltimore | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/t-rowe-price-via-growth-equity-interview-associate-biotech-venture-investing-cfa1c30?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Advantage Capital (via Growth Equity Interview Guide) | Summer Analyst, Investment Venture Strategy | New York | Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/advantage-capital-via-growth-equity-inte-summer-analyst-investment-venture-strategy-b521314?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Rubicon Technology Partners (via Growth Equity Interview Guide) | Associate, Investment Associate - Venture Investing | Denver | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/rubicon-technology-partners-via-growth-e-associate-investment-associate-venture-investing-d326f24?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Ewing Marion Kauffman Foundation (via Growth Equity Interview Guide) | Intern, Venture Investing | Kansas City | Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/ewing-marion-kauffman-foundation-via-gro-intern-venture-investing-8b80c29?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Noah Holdings (via Growth Equity Interview Guide) | Principal, Venture Capital Investing | Palo Alto | 7+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/noah-holdings-via-growth-equity-intervie-principal-venture-capital-investing-0241cc2?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Arnold Ventures (via Growth Equity Interview Guide) | Senior Associate, Mission-Aligned Investments | New York | 4+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/arnold-ventures-via-growth-equity-interv-senior-associate-mission-aligned-investments-8588047?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Alumni Ventures (via Growth Equity Interview Guide) | Executive-in-Residence, Office of the CEO | Boston | 8+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/alumni-ventures-via-growth-equity-interv-executive-in-residence-office-of-the-ceo-a40eda3?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| Sagard (via Growth Equity Interview Guide) | Associate, Venture Capital Funds | Greenwich | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/sagard-via-growth-equity-interview-guide-associate-venture-capital-funds-4e4a009?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
 | Alpine Investors (via Growth Equity Interview Guide) | Intern, Venture Investing | San Francisco | Intern | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/alpine-investors-via-growth-equity-inter-intern-venture-investing-48b3148?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
 | Momentum (via Growth Equity Interview Guide) | Summer Associate, Capital & Ventures | Dallas | Intern | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/momentum-via-growth-equity-interview-gui-summer-associate-capital-ventures-6b45bc6?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
 | KPMG (via Growth Equity Interview Guide) | Director, Venture Strategy & Investments | San Francisco | 8+ yrs | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/kpmg-via-growth-equity-interview-guide-director-venture-strategy-investments-45593c0?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
