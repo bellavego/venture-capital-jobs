@@ -1,6 +1,6 @@
 # Venture Capital Jobs
 
-**11 open roles at 7 employers** · updated December 23, 2026
+**11 open roles at 7 employers** · updated December 24, 2026
 
 Investor, platform and operations roles at venture capital firms, read from each firm's own careers site.
 
@@ -32,7 +32,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
