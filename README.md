@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **4 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs).
 
-**Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs).
+**Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs).
 
@@ -18,10 +18,10 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Ventures Associate | Washington +more | 2+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Ventures Associate | College Station | 2+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Ventures Analyst - Fintech | Sunnyvale | 0-2 yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
-| *Members only* | Corporate Venture Capital Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| *Members only* | Ventures Associate | Washington +more | 2+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=venture-capital&utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| *Members only* | Ventures Associate | College Station | 2+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=venture-capital&utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| *Members only* | Ventures Analyst - Fintech | Sunnyvale | 0-2 yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=venture-capital&utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
+| *Members only* | Corporate Venture Capital Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=venture-capital&utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
 | Equal Ventures | Spring/Summer MBA Internships (2027) | New York City | 2027 Summer Intern | 2026-12-11 | [Apply](https://www.bellavego.com/jobs/equal-ventures-spring-summer-mba-internships-2027-a13e7bd?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) | Junior Analyst - Venture Capital | Baltimore | 0-2 yrs | 2026-12-10 | [Apply](https://www.bellavego.com/jobs/stepstone-group-junior-analyst-venture-capital-b17dff2?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) | 2027 Venture Capital Summer Associate | Baltimore | 2027 Summer Intern | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/stepstone-group-2027-venture-capital-summer-associate-ff2646f?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) |
