@@ -2,7 +2,7 @@
 
 Investor, platform and operations roles at venture capital firms, read from each firm's own careers site.
 
-**47 open postings from 40 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs)
+**47 open postings from 40 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs)
 
 **7** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs) see them now.
 
