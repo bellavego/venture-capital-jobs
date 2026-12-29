@@ -2,7 +2,7 @@
 
 Investor, platform and operations roles at venture capital firms.
 
-**46 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
+**46 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
 
 Jump to: [First jobs, 0-2 years (11)](#first-jobs-0-2-years-11) · [Internships and summer programs (19)](#internships-and-summer-programs-19) · [2-5 years (12)](#2-5-years-12) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4) · [New in the last 3 days (5)](#new-in-the-last-3-days-5)
 
