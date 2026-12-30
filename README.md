@@ -1,5 +1,7 @@
 # Venture Capital Jobs
 
+**[Which venture capital jobs need no experience?](https://www.bellavego.com/answers/venture-capital-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answer)** As of December 29, 2026, BellAveGo lists 35 venture capital roles we read as entry-level at 30 employers.
+
 Investor, platform and operations roles at venture capital firms.
 
 **46 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
