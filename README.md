@@ -1,32 +1,30 @@
 # Venture Capital Jobs
 
-**[Which venture capital jobs need no experience?](https://www.bellavego.com/answers/venture-capital-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answer)** As of December 31, 2026, BellAveGo lists 36 venture capital roles we read as entry-level at 31 employers.
-
 Investor, platform and operations roles at venture capital firms.
 
-**51 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
+**51 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-account).** Free account with Google, no card. You need it to apply.
+
+**Recent free jobs**
+
+- [Ventures Associate](https://www.bellavego.com/jobs/plug-and-play-ventures-associate-dd2bd17?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Plug and Play · Washington, College Station · 2+ yrs · posted Dec 28
+- [Analyst](https://www.bellavego.com/jobs/rhapsody-venture-partners-analyst-47b1375?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Rhapsody Venture Partners · Cambridge, MA · 0-2 yrs (est.) · posted Dec 24
+- [Junior Analyst - Venture Capital](https://www.bellavego.com/jobs/stepstone-group-junior-analyst-venture-capital-b17dff2?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · StepStone Group · Baltimore, MD · 0-2 yrs (est.) · $52K a year · posted Dec 10
+- [Venture Capital Analyst](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-venture-capital-analyst-c4d3212?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · State of Wisconsin Investment Board · Madison, WI · 1+ yr · posted Nov 30
+- [2027 Ventures Intern - NYC](https://www.bellavego.com/jobs/galaxy-digital-2027-ventures-intern-nyc-5e15610?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Galaxy Digital · New York, NY · Summer 2027 · $114K yearly rate · posted Nov 19
 
 Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships and summer programs (20)](#internships-and-summer-programs-20) · [2-5 years (13)](#2-5-years-13) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4)
 
-**Newest free jobs**
-
-- [Analyst](https://www.bellavego.com/jobs/rhapsody-venture-partners-analyst-47b1375?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Rhapsody Venture Partners · Cambridge, MA · posted Dec 24
-- [Ventures Analyst - Fintech](https://www.bellavego.com/jobs/plug-and-play-ventures-analyst-fintech-d26a31d?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Plug and Play · Sunnyvale, CA · posted Dec 23
-- [Junior Analyst - Venture Capital](https://www.bellavego.com/jobs/stepstone-group-junior-analyst-venture-capital-b17dff2?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · StepStone Group · Baltimore, MD · posted Dec 10
-- [Venture Capital Analyst](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-venture-capital-analyst-c4d3212?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · State of Wisconsin Investment Board · Madison, WI · posted Nov 30
-- [2027 Ventures Intern - NYC](https://www.bellavego.com/jobs/galaxy-digital-2027-ventures-intern-nyc-5e15610?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Galaxy Digital · New York, NY · posted Nov 19
-
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-new). Sign in with Google, no card.
-
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+
+**[Which venture capital jobs need no experience?](https://www.bellavego.com/answers/venture-capital-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answer)** As of December 31, 2026, BellAveGo lists 36 venture capital roles we read as entry-level at 31 employers.
 
 **52 open postings from 43 employers on our board** (51 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** StepStone Group (3), Plug and Play (2), Rhapsody Venture Partners (2). 9 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/venture-capital-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/venture-capital-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## First jobs, 0-2 years (14)
 
@@ -130,4 +128,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/venture-capital-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/venture-capital-jobs/issues/new).
