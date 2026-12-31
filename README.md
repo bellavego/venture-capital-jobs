@@ -6,6 +6,8 @@ Investor, platform and operations roles at venture capital firms.
 
 **49 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [First jobs, 0-2 years (13)](#first-jobs-0-2-years-13) · [Internships and summer programs (19)](#internships-and-summer-programs-19) · [2-5 years (13)](#2-5-years-13) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
@@ -16,7 +18,7 @@ Jump to: [First jobs, 0-2 years (13)](#first-jobs-0-2-years-13) · [Internships 
 - [Venture Capital Analyst](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-venture-capital-analyst-c4d3212?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · State of Wisconsin Investment Board · Madison, WI · posted Nov 30
 - [2027 Ventures Intern - NYC](https://www.bellavego.com/jobs/galaxy-digital-2027-ventures-intern-nyc-5e15610?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Galaxy Digital · New York, NY · posted Nov 19
 
-**Members can open 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). 7-day trial, card needed, then $17 a month.
+**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -97,11 +99,11 @@ Jump to: [First jobs, 0-2 years (13)](#first-jobs-0-2-years-13) · [Internships 
 
 ## New in the last 3 days (1)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Link |
 |---|---|---|
-| Ventures Associate | Washington, DC | [Opens Dec 31](https://www.bellavego.com/finance/experienced/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=dd2bd17&utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.locked-trial) |
+| Ventures Associate | Washington, DC | [Opens Dec 31](https://www.bellavego.com/finance/experienced/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=dd2bd17&utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -115,7 +117,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
