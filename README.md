@@ -2,7 +2,7 @@
 
 Investor, platform and operations roles at venture capital firms.
 
-**51 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
+**50 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -14,13 +14,13 @@ Investor, platform and operations roles at venture capital firms.
 - [Venture Capital Analyst](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-venture-capital-analyst-c4d3212?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · State of Wisconsin Investment Board · Madison, WI · 1+ yr · posted Nov 30
 - [2027 Ventures Intern - NYC](https://www.bellavego.com/jobs/galaxy-digital-2027-ventures-intern-nyc-5e15610?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Galaxy Digital · New York, NY · Summer 2027 · $114K yearly rate · posted Nov 19
 
-Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships and summer programs (20)](#internships-and-summer-programs-20) · [2-5 years (13)](#2-5-years-13) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4)
+Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships and summer programs (19)](#internships-and-summer-programs-19) · [2-5 years (13)](#2-5-years-13) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4)
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**[Which venture capital jobs need no experience?](https://www.bellavego.com/answers/venture-capital-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answer)** As of December 31, 2026, BellAveGo lists 36 venture capital roles we read as entry-level at 31 employers.
+**[Which venture capital jobs need no experience?](https://www.bellavego.com/answers/venture-capital-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answer)** As of December 31, 2026, BellAveGo lists 35 venture capital roles we read as entry-level at 30 employers.
 
-**52 open postings from 43 employers on our board** (51 different jobs; some are posted once per office).
+**51 open postings from 42 employers on our board** (50 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** StepStone Group (3), Plug and Play (2), Rhapsody Venture Partners (2). 9 postings state pay.
 
@@ -45,7 +45,7 @@ Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships 
 | [State of Wisconsin Investment Board](https://www.bellavego.com/firms/state-of-wisconsin-investment-board?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.firm) | [Analyst, Venture Capital Investing](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-via-analyst-venture-capital-investing-7ebc641?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Madison, WI | 1+ yr |  | Dec 6 | [Apply](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-via-analyst-venture-capital-investing-7ebc641?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | [State of Wisconsin Investment Board](https://www.bellavego.com/firms/state-of-wisconsin-investment-board?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.firm) | [Venture Capital Analyst](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-venture-capital-analyst-c4d3212?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Madison, WI | 1+ yr |  | Nov 30 | [Apply](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-venture-capital-analyst-c4d3212?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 
-## Internships and summer programs (20)
+## Internships and summer programs (19)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -65,7 +65,6 @@ Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships 
 | Koch Disruptive Technologies | [Intern, Investment Analyst - Venture & Growth Strategy](https://www.bellavego.com/jobs/koch-disruptive-technologies-via-growth-intern-investment-analyst-venture-growth-strategy-8bae728?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Wichita, KS | Internship |  | Nov 8 | [Apply](https://www.bellavego.com/jobs/koch-disruptive-technologies-via-growth-intern-investment-analyst-venture-growth-strategy-8bae728?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.firm) | [2027 Venture Capital Summer Analyst](https://www.bellavego.com/jobs/stepstone-group-2027-venture-capital-summer-analyst-0d70bb4?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Baltimore, MD | Summer 2027 | $70K | Nov 2 | [Apply](https://www.bellavego.com/jobs/stepstone-group-2027-venture-capital-summer-analyst-0d70bb4?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | TrueBridge Capital Partners | [Summer Analyst, Venture Investing](https://www.bellavego.com/jobs/truebridge-capital-partners-via-growth-e-summer-analyst-venture-investing-25d017b?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Chapel Hill, NC | Internship |  | Nov 2 | [Apply](https://www.bellavego.com/jobs/truebridge-capital-partners-via-growth-e-summer-analyst-venture-investing-25d017b?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
-| Andreessen Horowitz | [Intern, Frontier Venture Strategy](https://www.bellavego.com/jobs/andreessen-horowitz-via-growth-equity-in-intern-frontier-venture-strategy-4a49d0e?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | New York, NY | Internship |  | Nov 2 | [Apply](https://www.bellavego.com/jobs/andreessen-horowitz-via-growth-equity-in-intern-frontier-venture-strategy-4a49d0e?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | ICONIQ | [2028 Venture & Growth Summer Analyst](https://www.bellavego.com/jobs/iconiq-2028-venture-growth-summer-analyst-4483a12?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | San Francisco, CA | Summer 2028 | $121K | Oct 30 | [Apply](https://www.bellavego.com/jobs/iconiq-2028-venture-growth-summer-analyst-4483a12?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | IQT | [Summer Associate, Investment Venture Strategy](https://www.bellavego.com/jobs/iqt-via-growth-equity-interview-guide-summer-associate-investment-venture-strategy-7735d2b?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Menlo Park, CA | Internship |  | Oct 5 | [Apply](https://www.bellavego.com/jobs/iqt-via-growth-equity-interview-guide-summer-associate-investment-venture-strategy-7735d2b?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | G2 Venture Partners | [Summer Venture Capital Intern](https://www.bellavego.com/jobs/g2-venture-partners-summer-venture-capital-intern-8b0b3fb?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Portola Valley, CA | Summer 2027 |  | Oct 1 | [Apply](https://www.bellavego.com/jobs/g2-venture-partners-summer-venture-capital-intern-8b0b3fb?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
@@ -121,10 +120,10 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Boston Finance Jobs](../../../boston-finance-jobs)
 - [Asset Management and Private Markets Jobs](../../../asset-management-jobs)
 - [Equity Research Jobs](../../../equity-research-jobs)
+- [Wealth Management Jobs](../../../wealth-management-jobs)
 - [California Finance Jobs](../../../california-finance-jobs)
 - [Texas Finance Jobs](../../../texas-finance-jobs)
 - [Private Equity Jobs and Internships](../../../private-equity-jobs)
-- [Private Credit and Direct Lending Jobs](../../../private-credit-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
