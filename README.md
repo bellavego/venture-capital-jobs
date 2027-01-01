@@ -20,12 +20,6 @@ Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships 
 
 **[Which venture capital jobs need no experience?](https://www.bellavego.com/answers/venture-capital-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answer)** As of December 31, 2026, BellAveGo lists 35 venture capital roles we read as entry-level at 30 employers.
 
-**51 open postings from 42 employers on our board** (50 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** StepStone Group (3), Plug and Play (2), Rhapsody Venture Partners (2). 9 postings state pay.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/venture-capital-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## First jobs, 0-2 years (14)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
@@ -95,6 +89,14 @@ Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships 
 | Alumni Ventures | [Executive-in-Residence, Office of the CEO](https://www.bellavego.com/jobs/alumni-ventures-via-growth-equity-interv-executive-in-residence-office-of-the-ceo-a40eda3?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Boston, MA | 8+ yrs | Dec 20 | [Apply](https://www.bellavego.com/jobs/alumni-ventures-via-growth-equity-interv-executive-in-residence-office-of-the-ceo-a40eda3?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | KPMG | [Director, Venture Strategy & Investments](https://www.bellavego.com/jobs/kpmg-via-growth-equity-interview-guide-director-venture-strategy-investments-45593c0?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | San Francisco, CA | 8+ yrs | Dec 13 | [Apply](https://www.bellavego.com/jobs/kpmg-via-growth-equity-interview-guide-director-venture-strategy-investments-45593c0?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | [Intuit](https://www.bellavego.com/firms/intuit?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.firm) | [Principal, Intuit Ventures](https://www.bellavego.com/jobs/intuit-via-growth-equity-interview-guide-principal-intuit-ventures-9e37707?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Mountain View, CA | 6+ yrs | Dec 13 | [Apply](https://www.bellavego.com/jobs/intuit-via-growth-equity-interview-guide-principal-intuit-ventures-9e37707?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
+
+## This list in numbers
+
+**51 open postings from 42 employers on our board** (50 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** StepStone Group (3), Plug and Play (2), Rhapsody Venture Partners (2). 9 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/venture-capital-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
