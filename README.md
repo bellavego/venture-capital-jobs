@@ -2,7 +2,7 @@
 
 Investor, platform and operations roles at venture capital firms.
 
-**50 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
+**49 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/venture-capital?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -14,13 +14,13 @@ Investor, platform and operations roles at venture capital firms.
 - [2027 Ventures Intern - NYC](https://www.bellavego.com/jobs/galaxy-digital-2027-ventures-intern-nyc-5e15610?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Galaxy Digital · New York, NY · Summer 2027 · $114K yearly rate · posted Nov 19
 - [Ventures Associate](https://www.bellavego.com/jobs/plug-and-play-ventures-associate-dd2bd17?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Plug and Play · Washington, College Station · 2+ yrs · posted Dec 28
 
-Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships and summer programs (19)](#internships-and-summer-programs-19) · [2-5 years (13)](#2-5-years-13) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4)
+Jump to: [First jobs, 0-2 years (13)](#first-jobs-0-2-years-13) · [Internships and summer programs (19)](#internships-and-summer-programs-19) · [2-5 years (13)](#2-5-years-13) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4)
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**[Which venture capital jobs need no experience?](https://www.bellavego.com/answers/venture-capital-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answer)** As of December 31, 2026, BellAveGo lists 35 venture capital roles we read as entry-level at 30 employers.
+**[Which venture capital jobs need no experience?](https://www.bellavego.com/answers/venture-capital-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answer)** As of January 1, 2027, BellAveGo lists 34 venture capital roles we read as entry-level at 29 employers.
 
-## First jobs, 0-2 years (14)
+## First jobs, 0-2 years (13)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -36,7 +36,6 @@ Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships 
 | Rubicon Technology Partners | [Associate, Investment Associate - Venture Investing](https://www.bellavego.com/jobs/rubicon-technology-partners-via-growth-e-associate-investment-associate-venture-investing-d326f24?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Denver, CO | 1+ yr |  | Dec 20 | [Apply](https://www.bellavego.com/jobs/rubicon-technology-partners-via-growth-e-associate-investment-associate-venture-investing-d326f24?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | Sagard | [Associate, Venture Capital Funds](https://www.bellavego.com/jobs/sagard-via-growth-equity-interview-guide-associate-venture-capital-funds-4e4a009?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Greenwich, CT | 1+ yr |  | Dec 20 | [Apply](https://www.bellavego.com/jobs/sagard-via-growth-equity-interview-guide-associate-venture-capital-funds-4e4a009?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | Unorthodox Ventures | [Analyst, Venture Investments](https://www.bellavego.com/jobs/unorthodox-ventures-via-growth-equity-in-analyst-venture-investments-cf52c83?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Austin, TX | 0-2 yrs (est.) |  | Dec 13 | [Apply](https://www.bellavego.com/jobs/unorthodox-ventures-via-growth-equity-in-analyst-venture-investments-cf52c83?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
-| University of Michigan | [Analyst, Venture Investment](https://www.bellavego.com/jobs/university-of-michigan-via-growth-equity-analyst-venture-investment-b77c06e?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Ann Arbor, MI | 0-2 yrs (est.) | $95K | Dec 13 | [Apply](https://www.bellavego.com/jobs/university-of-michigan-via-growth-equity-analyst-venture-investment-b77c06e?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 | [State of Wisconsin Investment Board](https://www.bellavego.com/firms/state-of-wisconsin-investment-board?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.firm) | [Analyst, Venture Capital Investing](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-via-analyst-venture-capital-investing-7ebc641?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.role) | Madison, WI | 1+ yr |  | Dec 6 | [Apply](https://www.bellavego.com/jobs/state-of-wisconsin-investment-board-via-analyst-venture-capital-investing-7ebc641?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.apply) |
 
 ## Internships and summer programs (19)
@@ -92,9 +91,9 @@ Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships 
 
 ## This list in numbers
 
-**51 open postings from 42 employers on our board** (50 different jobs; some are posted once per office).
+**50 open postings from 41 employers on our board** (49 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** StepStone Group (3), Plug and Play (2), Rhapsody Venture Partners (2). 9 postings state pay.
+**Employers with the most open roles:** StepStone Group (3), Plug and Play (2), Rhapsody Venture Partners (2). 8 postings state pay.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/venture-capital-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
