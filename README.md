@@ -14,6 +14,8 @@ Investor, platform and operations roles at venture capital firms.
 - [2027 Ventures Intern - NYC](https://www.bellavego.com/jobs/galaxy-digital-2027-ventures-intern-nyc-5e15610?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Galaxy Digital · New York, NY · Summer 2027 · $114K yearly rate · posted Nov 19
 - [Ventures Associate](https://www.bellavego.com/jobs/plug-and-play-ventures-associate-dd2bd17?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-free) · Plug and Play · Washington, College Station · 2+ yrs · posted Dec 28
 
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/venture-capital-internships-2027). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
+
 **Closing in the next 60 days (1 job)**
 
 - **Jan 5** · [Summer Intern, Venture Success: Venture Operations](https://www.bellavego.com/jobs/emerson-collective-summer-intern-venture-success-venture-operations-9022a32?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.top-closing) · Emerson Collective · San Francisco, CA · Summer 2027 · $52K yearly rate
@@ -112,6 +114,7 @@ Jump to: [First jobs, 0-2 years (13)](#first-jobs-0-2-years-13) · [Internships 
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=venture-capital-jobs&utm_content=venture-capital-jobs.answers).
 
